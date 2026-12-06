@@ -5,7 +5,7 @@
 #include <vector>
 #include <algorithm>
 
-std::ifstream file("input");
+std::ifstream file("../input");
 
 
 int main(void) {
